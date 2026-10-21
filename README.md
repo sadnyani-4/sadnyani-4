@@ -1,7 +1,7 @@
 # 💫 About Me
 🎓 **M.Sc. AI** student at the **Technical University of Munich (TUM)**.
 <br>
-🚀 **Founding Engineer** at **RoomEase** — built & scaled to 17k+ users and counting.
+🚀 **Founding Engineer** at **RoomEase**, built & scaled to 17k+ users and counting.
 <br>
 🤖 Building with **Autonomous Agents, LLM Orchestration, RAG**, and full-stack web architectures (TypeScript, Python, React).
 <br>
