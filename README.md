@@ -1,13 +1,15 @@
 # 💫 About Me
-👯 Keen to collaborate on ReactJS frontend projects, especially UX or data viz-focused.
+🎓 **M.Sc. AI** student at the **Technical University of Munich (TUM)**.
 <br>
-🤝 Seeking help with advanced React state management and frontend performance optimisation.
+🚀 **Founding Engineer** at **RoomEase** — built & scaled to 17k+ users and counting.
 <br>
-🌱 Currently learning more about Artificial Intelligence and Machine Learning.
+🤖 Building with **Autonomous Agents, LLM Orchestration, RAG**, and full-stack web architectures (TypeScript, Python, React).
 <br>
-💬 Ask me about ReactJS, my ML projects (sign-to-speech, sentiment analysis), or problem-solving.
+👯 Keen to collaborate on **Applied AI applications, multi-agent frameworks, and high-impact software systems**.
 <br>
-⚡ Tried teaching my turtle Python. Didn't go great.
+💬 Ask me about **RoomEase, agentic workflows, machine learning**, or shipping products end-to-end.
+<br>
+⚡ Still trying to teach my code to write itself... making better progress than with my turtle.
 <br>
 
 
