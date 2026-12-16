@@ -34,9 +34,9 @@
 
 I build **autonomous agents, LLM orchestration pipelines, and full-stack AI products**—currently scaling **RoomEase (17k+ users)** as Founding Engineer while pursuing my **M.Sc. in AI at TU Munich (TUM)**.
 
-🤖 **Focus:** Multi-agent frameworks, production RAG, and end-to-end web systems (`Python`, `TypeScript`, `React`)
-👯 **Collaborations:** Open to applied AI applications, agentic workflows, and high-impact software
-🐢 **Fun fact:** *Still trying to teach my code to write itself... making better progress than with my turtle.*
+- **Focus:** Multi-agent frameworks, production RAG, and end-to-end web systems (`Python`, `TypeScript`, `React`)
+- **Collaborations:** Open to applied AI applications, agentic workflows, and high-impact software
+- **Fun fact:** *Still trying to teach my code to write itself... making better progress than with my turtle.*
 
 <br/>
 
