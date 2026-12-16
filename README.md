@@ -36,7 +36,8 @@ I build **autonomous agents, LLM orchestration pipelines, and full-stack AI prod
 
 - **Focus:** Multi-agent frameworks, production RAG, and end-to-end web systems (`Python`, `TypeScript`, `React`)
 - **Collaborations:** Open to applied AI applications, agentic workflows, and high-impact software
-- *Still trying to teach my code to write itself... making better progress than with my turtle.*
+
+_Still trying to teach my code to write itself... making better progress than with my turtle._
 
 <br/>
 
