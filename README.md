@@ -1,17 +1,17 @@
 <div align="center">
 
-# sadnyani ✧
+# sadnyani 🥀
 
-**ai engineer • founding builder • tum m.sc. ai**
+**AI engineer • founding builder • TUM M.Sc. AI**
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans&weight=500&size=17&duration=3200&pause=1000&color=7EE787&center=true&vCenter=true&width=620&lines=building+autonomous+agents+%26+llm+orchestration.;scaling+RoomEase+to+17%2C000%2B+users.;teaching+code+to+write+itself+(faster+than+my+turtle)." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans&weight=500&size=17&duration=3200&pause=1000&color=7EE787&center=true&vCenter=true&width=620&lines=building+autonomous+agents+%26+LLM+orchestration.;scaling+RoomEase+to+17%2C000%2B+users.;teaching+code+to+write+itself+(faster+than+my+turtle)." alt="Typing SVG" />
 </a>
 
 <br/>
 
 <a href="mailto:sad.nyani13@gmail.com">
-  <img src="https://img.shields.io/badge/get%20in%20touch-sad.nyani13%40gmail.com-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/sad.nyani13%40gmail.com-238636?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=sadnyani-4&label=listeners&color=8957e5&style=for-the-badge" alt="Listeners" />
 
@@ -30,17 +30,17 @@
 
 <br/>
 
-### 🌿 About
+### About
 
-I build **autonomous agents, LLM orchestration pipelines, and full-stack AI products**—currently scaling **RoomEase (17k+ users)** as Founding Engineer while pursuing my **M.Sc. in AI at TU Munich (TUM)**.
+I build **autonomous agents, LLM orchestration pipelines, and full-stack AI products**, currently scaling **RoomEase (17k+ users)** as Founding Engineer while pursuing my **M.Sc. in AI at TU Munich (TUM)**.
 
 - **Focus:** Multi-agent frameworks, production RAG, and end-to-end web systems (`Python`, `TypeScript`, `React`)
 - **Collaborations:** Open to applied AI applications, agentic workflows, and high-impact software
-- **Fun fact:** *Still trying to teach my code to write itself... making better progress than with my turtle.*
+- *Still trying to teach my code to write itself... making better progress than with my turtle.*
 
 <br/>
 
-### 🎞️ Stack
+### Stack
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -56,7 +56,7 @@ I build **autonomous agents, LLM orchestration pipelines, and full-stack AI prod
 
 <br/>
 
-### 📻 Activity
+### Activity
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=sadnyani-4&bg_color=00000000&title_color=7ee787&text_color=8b949e&icon_color=d2a8ff&border_color=30363d&count_private=true" alt="GitHub Stats" />
