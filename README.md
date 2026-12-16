@@ -61,6 +61,4 @@ I build **autonomous agents, LLM orchestration pipelines, and full-stack AI prod
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=sadnyani-4&bg_color=00000000&title_color=7ee787&text_color=8b949e&icon_color=d2a8ff&border_color=30363d&count_private=true" alt="GitHub Stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadnyani-4&bg_color=00000000&title_color=7ee787&text_color=8b949e&border_color=30363d&count_private=true&layout=compact" alt="Top Languages" />
-  <br/><br/>
-  <img src="https://ghchart.rshah.org/2ea043/sadnyani-4" width="95%" alt="Contribution Heatmap" />
 </div>
