@@ -46,12 +46,10 @@ _Still trying to teach my code to write itself... making better progress than wi
 <div align="center">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java,dart,react,nextjs,nodejs,express,django,flutter,redux&perline=7&theme=dark#gh-dark-mode-only" alt="Languages & Frameworks" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java,dart,react,nextjs,nodejs,express,django,flutter,redux&perline=7&theme=light#gh-light-mode-only" alt="Languages & Frameworks" />
   </a>
   <br/><br/>
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,aws,azure,kubernetes,firebase,mongodb,mysql,vercel,git,figma,raspberrypi&perline=7&theme=dark#gh-dark-mode-only" alt="AI, Cloud & Design" />
-    <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,aws,azure,kubernetes,firebase,mongodb,mysql,vercel,git,figma,raspberrypi&perline=7&theme=light#gh-light-mode-only" alt="AI, Cloud & Design" />
   </a>
 </div>
 
